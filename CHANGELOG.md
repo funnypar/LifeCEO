@@ -1,5 +1,26 @@
 # Changelog
 
+## v5.5.2 — Alarm fixes
+- **The alarm always shows both Done and Snooze.** Snooze could be missing with the phone sideways, or on small screens.
+- Nothing hides behind the camera cutout or the system bars when the phone is sideways.
+
+## v5.5.1 — Much smaller
+- The download is about 3.5 MB instead of 25 MB.
+
+## v5.5 — Any currency
+- **Subscriptions in any currency**: common ones as buttons, every other one behind a searchable "More…". A new subscription starts in the last currency you used.
+- **Subscriptions and Money work together**: one total in your currency, its share of your income, and what's left this month. You can set the exchange rate right on the subscription.
+- Fixed: an exchange rate typed with a decimal comma ("42,5") was read as 425.
+
+## v5.4 — A quick tour
+- **New here? A one-minute tour** shows you around. Skip it any time, or replay it from Settings → Show tutorial.
+- Empty tabs say what they're for and have a button to add the first item.
+
+## v5.3 — Fully offline again
+- **Juno, the assistant, is gone**, and so is the internet permission. The app can't send your data anywhere.
+- Your reminders, subscriptions, projects, ideas, shopping and money are untouched. Only Juno's own settings are deleted.
+- **A new black and red look** and a new app icon.
+
 ## v5.2 — Talk to Juno
 - **Juno has its own button**, bottom-left, opposite the +. It's a little character now: a wobbly blob with eyes that blink and look around, and it ponders with thought bubbles while it works out an answer. The + is a plain add button again.
 - **Tap Juno for a voice conversation.** It greets you, listens, answers out loud and listens again, hands-free. Tap it to interrupt; when you go quiet it dozes until you tap it. Hold Juno for a quick one-off ask.

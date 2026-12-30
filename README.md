@@ -42,7 +42,7 @@
 ### 💳 Subs: know before you're charged
 - Track every subscription and free trial: price, currency, billing cycle, next renewal.
 - Get a notification a few days before a renewal (default 3 days at 09:00), and **before a free trial turns into a paid one**.
-- See what you spend per month and per year, a 30-day renewal strip, and a spending breakdown by category.
+- Prices in any currency, with one total in yours: per month, per year and as a share of your income. Plus a 30-day renewal strip, and a spending breakdown by category.
 
 ### 📊 Projects: see how far along you are
 - Keep the projects you care about, with an optional deadline.
@@ -72,7 +72,7 @@
 
 ## Install
 
-Life CEO isn't on the Play Store. You install the APK file directly ("sideloading"). It takes about a minute.
+Life CEO is also [on Google Play](https://play.google.com/store/apps/details?id=com.funnypar.lifeceo). To install the APK file directly ("sideloading") instead, it takes about a minute.
 
 1. **Download** [`LifeCEO.apk`](https://github.com/funnypar/LifeCEO/releases/latest/download/LifeCEO.apk) on your Android phone.
 2. **Open** the downloaded file from your notifications or the Files / Downloads app.
@@ -131,10 +131,10 @@ Yes. It uses the alarm volume, like your clock app.
 No, Android only (Android 12 or newer).
 
 **Can I back up or move my data to a new phone?**
-Not yet. Data lives on the phone only.
+Yes. **Settings → Your data → Export** saves everything, voice memos included, in one file. Import it on the new phone.
 
-**Why isn't it on the Play Store?**
-It's a small personal project. Sideloading keeps it free and simple.
+**Is it on Google Play?**
+Yes, [here](https://play.google.com/store/apps/details?id=com.funnypar.lifeceo). The Play version and this download are separate apps on your phone, so data doesn't carry over by itself: use **Settings → Your data → Export**, then Import. Remove one of them, or your reminders will ring twice.
 
 ---
 

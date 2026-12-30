@@ -11,19 +11,19 @@
 <meta property="og:image" content="assets/screens/today.webp">
 <style>
 :root{
-  --bg:#F4F5FA; --surface:#FFFFFF; --fg:#16182B; --muted:#5D6178; --line:#E4E6F0;
-  --accent:#4F57D6; --accent-fg:#fff; --teal:#0E9C8E; --coral:#F0605A; --green:#169B62; --amber:#E5A12A;
-  --shadow:0 10px 40px rgba(30,34,80,.10);
+  --bg:#F4F4F5; --surface:#FFFFFF; --fg:#17171A; --muted:#5F5F68; --line:#E5E5E9;
+  --accent:#D3121F; --accent-fg:#fff; --amber:#E5A12A;
+  --shadow:0 10px 40px rgba(20,20,24,.10);
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0D0E17; --surface:#171927; --fg:#ECEDF6; --muted:#9A9DB4; --line:#262839;
-    --accent:#7C83F2; --shadow:0 10px 40px rgba(0,0,0,.45);
+    --bg:#0B0B0D; --surface:#18181B; --fg:#F1F1F3; --muted:#A0A0AA; --line:#2A2A2F;
+    --accent:#FF5A64; --shadow:0 10px 40px rgba(0,0,0,.45);
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0D0E17; --surface:#171927; --fg:#ECEDF6; --muted:#9A9DB4; --line:#262839;
-  --accent:#7C83F2; --shadow:0 10px 40px rgba(0,0,0,.45);
+  --bg:#0B0B0D; --surface:#18181B; --fg:#F1F1F3; --muted:#A0A0AA; --line:#2A2A2F;
+  --accent:#FF5A64; --shadow:0 10px 40px rgba(0,0,0,.45);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -39,14 +39,14 @@ nav .links a:hover{color:var(--fg)}
 @media (max-width:560px){nav .links .opt{display:none}}
 
 .hero{position:relative;overflow:hidden;border-radius:32px;margin:8px 0 0;padding:56px 40px;color:#fff;
-  background:linear-gradient(160deg,#3B42C4 0%,#6E63D6 45%,#B57ACB 75%,#FF9F86 100%);box-shadow:var(--shadow);
+  background:linear-gradient(160deg,#0B0B0D 0%,#1D0C0F 45%,#6E0F18 80%,#B3141F 100%);box-shadow:var(--shadow);
   display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
 .hero h1{font-size:clamp(38px,6vw,64px);line-height:1.02;margin:0 0 14px;letter-spacing:-.02em}
 .hero p.lead{font-size:clamp(17px,2vw,20px);opacity:.92;margin:0 0 28px;max-width:30em}
 .hero .arc{position:absolute;left:-10%;right:-10%;bottom:-62%;height:120%;border:2px dashed rgba(255,255,255,.28);border-radius:50%;pointer-events:none}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn.primary{background:#fff;color:#2E35A8;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.btn.primary{background:#fff;color:#B3101B;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 .btn.ghost{color:#fff;border:1.5px solid rgba(255,255,255,.55)}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .meta{margin-top:18px;font-size:14px;opacity:.85}
@@ -103,7 +103,7 @@ summary::after{content:"+";float:right;color:var(--muted);font-weight:400}
 details[open] summary::after{content:"–"}
 details p{color:var(--muted);margin:10px 0 0}
 
-.final{margin:64px 0 24px;text-align:center;border-radius:28px;padding:44px 20px;color:#fff;background:linear-gradient(160deg,#3B42C4,#8F74D8 60%,#FF9F86)}
+.final{margin:64px 0 24px;text-align:center;border-radius:28px;padding:44px 20px;color:#fff;background:linear-gradient(160deg,#0B0B0D,#4A0D14 60%,#B3141F)}
 .final h2{margin-bottom:10px}
 .final p{opacity:.9;margin:0 0 22px}
 footer{text-align:center;color:var(--muted);font-size:14px;padding:12px 0 40px}
@@ -127,7 +127,7 @@ footer a{color:var(--muted)}
     <div class="arc"></div>
     <div style="position:relative;z-index:1">
       <h1>Run your day<br>like a company.</h1>
-      <p class="lead">Reminders that actually ring, a shopping list, subscriptions, projects and your monthly money plan, in one private Android app. Now with Juno, an assistant you just talk to.</p>
+      <p class="lead">Reminders that actually ring, a shopping list, subscriptions, projects and your monthly money plan, in one private Android app.</p>
       <div class="ctas">
         <a class="btn primary" href="https://github.com/funnypar/LifeCEO/releases/latest/download/LifeCEO.apk">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
@@ -135,7 +135,7 @@ footer a{color:var(--muted)}
         </a>
         <a class="btn ghost" href="#install">How to install</a>
       </div>
-      <div class="meta">v<span id="ver">5.2</span> · Android 12+ · ~25 MB · Free</div>
+      <div class="meta">v<span id="ver">5.5.2</span> · Android 12+ · ~3.5 MB · Free</div>
     </div>
     <div class="phone"><img src="assets/screens/today.webp" alt="Life CEO Today screen" width="540" height="1200"></div>
   </header>
@@ -143,7 +143,7 @@ footer a{color:var(--muted)}
   <div class="badges">
     <span class="badge"><b>No ads</b></span>
     <span class="badge"><b>No account</b></span>
-    <span class="badge"><b>Offline</b> unless you turn on Juno</span>
+    <span class="badge"><b>No internet permission</b></span>
     <span class="badge">Light &amp; dark</span>
     <span class="badge">Any currency, including Toman &amp; TL</span>
   </div>
@@ -154,7 +154,7 @@ footer a{color:var(--muted)}
     <div class="features">
       <article class="card">
         <div>
-          <h3><span class="dot" style="background:#4F57D6"></span>Today</h3>
+          <h3><span class="dot" style="background:var(--accent)"></span>Today</h3>
           <p style="margin:0">Reminders that won't let you forget.</p>
           <ul>
             <li>A full-screen alarm that rings on the lock screen and through silent mode</li>
@@ -166,7 +166,7 @@ footer a{color:var(--muted)}
       </article>
       <article class="card">
         <div>
-          <h3><span class="dot" style="background:#A945CF"></span>Shop</h3>
+          <h3><span class="dot" style="background:var(--accent)"></span>Shop</h3>
           <p style="margin:0">One list for every store.</p>
           <ul>
             <li>Type "milk @Lidl" to tag a store. The list groups by store, with chips to show one at a time</li>
@@ -178,11 +178,11 @@ footer a{color:var(--muted)}
       </article>
       <article class="card">
         <div>
-          <h3><span class="dot" style="background:var(--teal)"></span>Subs</h3>
+          <h3><span class="dot" style="background:var(--accent)"></span>Subs</h3>
           <p style="margin:0">Know before you're charged.</p>
           <ul>
             <li>Warnings before renewals, and before free trials turn into paid plans</li>
-            <li>Monthly and yearly totals, plus a 30-day renewal strip</li>
+            <li>Any currency, with one monthly total in yours and its share of your income</li>
             <li>A spending breakdown by category</li>
           </ul>
         </div>
@@ -190,7 +190,7 @@ footer a{color:var(--muted)}
       </article>
       <article class="card">
         <div>
-          <h3><span class="dot" style="background:var(--coral)"></span>Projects</h3>
+          <h3><span class="dot" style="background:var(--accent)"></span>Projects</h3>
           <p style="margin:0">See how far along you are.</p>
           <ul>
             <li>Progress in 10% steps. Tap the bar to update</li>
@@ -202,7 +202,7 @@ footer a{color:var(--muted)}
       </article>
       <article class="card">
         <div>
-          <h3><span class="dot" style="background:var(--amber)"></span>Ideas</h3>
+          <h3><span class="dot" style="background:var(--accent)"></span>Ideas</h3>
           <p style="margin:0">Every idea gets a decision.</p>
           <ul>
             <li>A weekly board meeting: Fund it into a project, Hold it, or Kill it</li>
@@ -214,7 +214,7 @@ footer a{color:var(--muted)}
       </article>
       <article class="card">
         <div>
-          <h3><span class="dot" style="background:var(--green)"></span>Money</h3>
+          <h3><span class="dot" style="background:var(--accent)"></span>Money</h3>
           <p style="margin:0">Your monthly plan at a glance.</p>
           <ul>
             <li>Salary, bills and subscriptions give you what's free this month</li>
@@ -223,18 +223,6 @@ footer a{color:var(--muted)}
           </ul>
         </div>
         <img src="assets/screens/money.webp" alt="Money" loading="lazy">
-      </article>
-      <article class="card">
-        <div>
-          <h3><span class="dot" style="background:linear-gradient(135deg,#6C63FF,#C95BE8,#2FD0B0)"></span>Juno</h3>
-          <p style="margin:0">Your chief of staff. Just say it.</p>
-          <ul>
-            <li>"Remind me to stretch at 7am on weekdays" or "Netflix 12.99 a month, renews on the 3rd", and it's done, with Undo and Edit</li>
-            <li>Tap Juno for a hands-free voice conversation; it answers out loud in a young British voice</li>
-            <li>Rename it, pick its look and a Concise, Friendly or Playful personality. Optional and off until you turn it on</li>
-          </ul>
-        </div>
-        <img src="assets/screens/juno.webp" alt="Juno" loading="lazy">
       </article>
     </div>
   </section>
@@ -252,14 +240,13 @@ footer a{color:var(--muted)}
       <figure><img src="assets/screens/ideas.webp" alt="" loading="lazy"><figcaption>Ideas</figcaption></figure>
       <figure><img src="assets/screens/meeting.webp" alt="" loading="lazy"><figcaption>Board meeting</figcaption></figure>
       <figure><img src="assets/screens/money.webp" alt="" loading="lazy"><figcaption>Money</figcaption></figure>
-      <figure><img src="assets/screens/juno.webp" alt="" loading="lazy"><figcaption>Juno</figcaption></figure>
       <figure><img src="assets/screens/settings.webp" alt="" loading="lazy"><figcaption>Settings</figcaption></figure>
     </div>
   </section>
 
   <section id="install">
     <h2>Install in a minute</h2>
-    <p class="sub">Life CEO isn't on the Play Store. You install the APK file directly.</p>
+    <p class="sub">Life CEO is also <a href="https://play.google.com/store/apps/details?id=com.funnypar.lifeceo">on Google Play</a>. To install the APK file directly instead:</p>
     <ol class="steps">
       <li><b>Download</b> <a href="https://github.com/funnypar/LifeCEO/releases/latest/download/LifeCEO.apk">LifeCEO.apk</a> on your Android phone.</li>
       <li><b>Open</b> the file from your notifications or the Files / Downloads app.</li>
@@ -274,7 +261,7 @@ footer a{color:var(--muted)}
 
   <section>
     <h2>Permissions and why</h2>
-    <p class="sub">Almost all of them exist so alarms ring when they should. Only Internet can send anything, and only while you use Juno.</p>
+    <p class="sub">Almost all of them exist so alarms ring when they should. None of them can send your data anywhere.</p>
     <table class="table">
       <thead><tr><th>Permission</th><th>Why</th></tr></thead>
       <tbody>
@@ -283,8 +270,7 @@ footer a{color:var(--muted)}
         <tr><td>Full-screen notifications</td><td>To show the alarm over the lock screen</td></tr>
         <tr><td>Run at startup</td><td>To re-arm alarms after a restart</td></tr>
         <tr><td>Vibrate, stay awake</td><td>To ring until you tap Done or Snooze</td></tr>
-        <tr><td>Microphone (optional)</td><td>To record a voice memo on an idea, and to talk to Juno, only while you are recording or talking. Asked the first time</td></tr>
-        <tr><td>Internet</td><td>Only for Juno, and only while you use it. Nothing goes online while Juno is off</td></tr>
+        <tr><td>Microphone (optional)</td><td>Only to record a voice memo on an idea, asked the first time you tap record</td></tr>
       </tbody>
     </table>
   </section>
@@ -292,8 +278,8 @@ footer a{color:var(--muted)}
   <section>
     <h2>Private by design</h2>
     <div class="privacy">
-      <div class="pv"><b>On your phone only</b><span>Everything is stored in the app's private storage. Nothing is uploaded unless you use Juno.</span></div>
-      <div class="pv"><b>Juno is opt-in</b><span>Off until you turn it on. While you use it, your words and a short summary of your lists are sent to work out what you mean, and nothing is kept. <a href="privacy.html">Details</a></span></div>
+      <div class="pv"><b>On your phone only</b><span>Everything is stored in the app's private storage. Nothing is uploaded.</span></div>
+      <div class="pv"><b>No internet permission</b><span>The app has no way to reach the network.</span></div>
       <div class="pv"><b>No account, no tracking</b><span>No sign-up, no analytics, no ads.</span></div>
     </div>
   </section>
@@ -304,14 +290,13 @@ footer a{color:var(--muted)}
     <details><summary>Does it ring in silent mode?</summary><p>Yes. It uses the alarm volume, like your clock app.</p></details>
     <details><summary>Is there an iPhone version?</summary><p>No, Android only (Android 12 or newer).</p></details>
     <details><summary>Can I move my data to a new phone?</summary><p>Yes. Settings → Your data → Export saves everything, voice memos included, in one file. Import it on the new phone.</p></details>
-    <details><summary>Does Juno cost anything?</summary><p>No. Juno is free, with 50 requests a day per phone. It's off until you turn it on in Settings, and the rest of the app works the same without it.</p></details>
-    <details><summary>Why isn't it on the Play Store?</summary><p>It's a small personal project. Sideloading keeps it free and simple.</p></details>
-    <details><summary>What changed recently?</summary><p>See the <a href="https://github.com/funnypar/LifeCEO/blob/main/CHANGELOG.md">changelog</a>. The latest version, 5.2, gives Juno its own button and a voice conversation.</p></details>
+    <details><summary>Is it on Google Play?</summary><p>Yes, <a href="https://play.google.com/store/apps/details?id=com.funnypar.lifeceo">here</a>. The Play version and this download are separate apps on your phone, so data doesn't carry over by itself: use Settings → Your data → Export, then Import. Remove one of them, or your reminders will ring twice.</p></details>
+    <details><summary>What changed recently?</summary><p>See the <a href="https://github.com/funnypar/LifeCEO/blob/main/CHANGELOG.md">changelog</a>. The latest version, 5.5.2, is black and red, takes subscriptions in any currency, adds a quick tour, removes the Juno assistant and the internet permission, and is much smaller to download.</p></details>
   </section>
 
   <div class="final">
     <h2>Take charge of your day.</h2>
-    <p>Free. Private. About 25 MB.</p>
+    <p>Free. Private. About 3.5 MB.</p>
     <a class="btn primary" href="https://github.com/funnypar/LifeCEO/releases/latest/download/LifeCEO.apk">Download LifeCEO.apk</a>
   </div>
 
