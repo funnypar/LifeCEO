@@ -1,5 +1,10 @@
 # Changelog
 
+## v5.5.3 — Tap and alarm fixes
+- **Next, Back and Skip in the tour work on the first tap.** A finger that moved slightly used to cancel the tap.
+- **You can always stop an alarm.** Swiping its notification away now snoozes it for 10 minutes; before, the phone kept ringing with no buttons to stop it.
+- If you open the app while an alarm is ringing, Done and Snooze appear right away, even if notifications aren't allowed.
+
 ## v5.5.2 — Alarm fixes
 - **The alarm always shows both Done and Snooze.** Snooze could be missing with the phone sideways, or on small screens.
 - Nothing hides behind the camera cutout or the system bars when the phone is sideways.
